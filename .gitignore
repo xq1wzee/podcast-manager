@@ -1,19 +1,8 @@
-# PyCharm
 .idea/
-
-# Virtual environment
 .venv/
 venv/
-
-# Python cache
 __pycache__/
 *.py[cod]
-
-# Database
 *.db
-
-# macOS
 .DS_Store
-
-# Pytest
 .pytest_cache/
